@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prashant Chaturvedi | Frontend Web Developer</title>
+  <meta name="description" content="Prashant Chaturvedi - Frontend Web Developer & Website Designer. Building modern, fast & premium websites for businesses." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>PC<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content" data-aos="fade-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Freelance Projects
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Prashant</span><br />
+          <span class="hero-title-line2">Chaturvedi</span>
+        </h1>
+        <p class="hero-subtitle">Frontend Web Developer <span class="divider">|</span> Website Designer</p>
+        <p class="hero-tagline">Building <span class="highlight">Modern, Fast & Premium</span> Websites<br class="br-desktop" /> for Businesses.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Contact Me</span>
+            <i class="fas fa-paper-plane"></i>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="9">0</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="5">0</span>
+            <span class="stat-label">Business Types</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="100">0</span><span class="stat-percent">%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="hero-card-wrapper">
+          <div class="hero-card">
+            <div class="code-window">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="file-name">portfolio.js</span>
+              </div>
+              <div class="code-body">
+                <div class="code-line"><span class="code-keyword">const</span> <span class="code-var">developer</span> = {</div>
+                <div class="code-line indent"><span class="code-key">name</span>: <span class="code-string">"Prashant Chaturvedi"</span>,</div>
+                <div class="code-line indent"><span class="code-key">role</span>: <span class="code-string">"Frontend Developer"</span>,</div>
+                <div class="code-line indent"><span class="code-key">skills</span>: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JS"</span>],</div>
+                <div class="code-line indent"><span class="code-key">passion</span>: <span class="code-string">"Premium Design"</span>,</div>
+                <div class="code-line indent"><span class="code-key">available</span>: <span class="code-bool">true</span></div>
+                <div class="code-line">};</div>
+                <div class="code-line">&nbsp;</div>
+                <div class="code-line"><span class="code-keyword">console</span>.<span class="code-fn">log</span>(<span class="code-string">"Let's build something"</span></div>
+                <div class="code-line"><span class="code-string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amazing! 🚀"</span>);</div>
+              </div>
+            </div>
+            <div class="floating-badge badge-html"><i class="fab fa-html5"></i> HTML5</div>
+            <div class="floating-badge badge-css"><i class="fab fa-css3-alt"></i> CSS3</div>
+            <div class="floating-badge badge-js"><i class="fab fa-js"></i> JavaScript</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Get to know me better</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <div class="about-img-bg"></div>
+            <div class="about-avatar">
+              <div class="avatar-initials">PC</div>
+            </div>
+            <div class="about-badge about-badge-1">
+              <i class="fas fa-code"></i> Clean Code
+            </div>
+            <div class="about-badge about-badge-2">
+              <i class="fas fa-mobile-alt"></i> Responsive
+            </div>
+            <div class="about-badge about-badge-3">
+              <i class="fas fa-bolt"></i> Fast
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <h3 class="about-heading">I'm <span class="gradient-text">Prashant Chaturvedi</span>,<br />a Frontend Web Developer</h3>
+          <p class="about-text">I'm a passionate <strong>Frontend Web Developer</strong> dedicated to crafting modern, responsive, and high-converting websites for businesses and startups. I specialize in creating stunning online experiences that not only look great but also drive real results.</p>
+          <p class="about-text">From <strong>hospitals</strong> and <strong>restaurants</strong> to <strong>gyms</strong>, <strong>schools</strong>, and <strong>salons</strong> — I've helped businesses across diverse industries build a strong online presence with premium web design and fast performance.</p>
+          <p class="about-text">My focus is always on <strong>clean UI</strong>, <strong>pixel-perfect design</strong>, and delivering projects that exceed client expectations.</p>
+          <div class="about-info-grid">
+            <div class="about-info-item">
+              <i class="fas fa-user"></i>
+              <div>
+                <span class="info-label">Name</span>
+                <span class="info-value">Prashant Chaturvedi</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <span class="info-label">Role</span>
+                <span class="info-value">Frontend Developer</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">pcstudio1600@gmail.com</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Status</span>
+                <span class="info-value available-status">Available for Work</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-cta">
+            <a href="#projects" class="btn btn-primary"><span>See My Work</span> <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/pcstudio16" target="_blank" class="btn btn-ghost"><i class="fab fa-github"></i> <span>GitHub</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="skills-bg">
+      <div class="skills-blob"></div>
+    </div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies & tools I work with</p>
+      </div>
+      <div class="skills-grid" data-aos="fade-up">
+        <div class="skill-card" data-delay="0">
+          <div class="skill-icon html-icon">
+            <i class="fab fa-html5"></i>
+          </div>
+          <h3 class="skill-name">HTML5</h3>
+          <p class="skill-desc">Semantic, accessible & SEO-optimized markup</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          <span class="skill-percent">95%</span>
+        </div>
+        <div class="skill-card" data-delay="100">
+          <div class="skill-icon css-icon">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <h3 class="skill-name">CSS3</h3>
+          <p class="skill-desc">Animations, Flexbox, Grid & modern layouts</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          <span class="skill-percent">92%</span>
+        </div>
+        <div class="skill-card" data-delay="200">
+          <div class="skill-icon js-icon">
+            <i class="fab fa-js-square"></i>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">Interactive & dynamic web experiences</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card" data-delay="300">
+          <div class="skill-icon responsive-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3 class="skill-name">Responsive Design</h3>
+          <p class="skill-desc">Mobile-first, cross-device compatible websites</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+          <span class="skill-percent">93%</span>
+        </div>
+        <div class="skill-card" data-delay="400">
+          <div class="skill-icon git-icon">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <h3 class="skill-name">Git & GitHub</h3>
+          <p class="skill-desc">Version control & collaborative development</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+        <div class="skill-card" data-delay="500">
+          <div class="skill-icon ui-icon">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3 class="skill-name">UI/UX Design</h3>
+          <p class="skill-desc">Beautiful, user-centered interface design</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-percent">88%</span>
+        </div>
+        <div class="skill-card" data-delay="600">
+          <div class="skill-icon landing-icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h3 class="skill-name">Landing Page Design</h3>
+          <p class="skill-desc">High-converting pages that drive results</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card" data-delay="700">
+          <div class="skill-icon biz-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3 class="skill-name">Business Websites</h3>
+          <p class="skill-desc">Professional sites for businesses & startups</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="94"></div></div>
+          <span class="skill-percent">94%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Portfolio</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real websites built for real businesses</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-hospital">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/hospital-demo/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-hospital"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Healthcare</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Hospital Website</h3>
+            <p class="project-desc">A clean, professional hospital website with services listing, doctors section, and appointment booking interface.</p>
+            <a href="https://pcstudio16.github.io/hospital-demo/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-restaurant">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/Restaurant-demo/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-utensils"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Restaurant</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Restaurant Website</h3>
+            <p class="project-desc">A mouth-watering restaurant website featuring menu showcase, gallery, and reservation system with elegant design.</p>
+            <a href="https://pcstudio16.github.io/Restaurant-demo/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-gym">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/gym-demo/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-dumbbell"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Fitness</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Gym Website</h3>
+            <p class="project-desc">A high-energy gym website with membership plans, trainer profiles, and fitness programs display.</p>
+            <a href="https://pcstudio16.github.io/gym-demo/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-school">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/school-demo/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-graduation-cap"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Education</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">School Website</h3>
+            <p class="project-desc">A professional school website featuring academics, admissions, gallery, and contact information.</p>
+            <a href="https://pcstudio16.github.io/school-demo/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-barber">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/barber-demo/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-cut"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Barber</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Barber Website</h3>
+            <p class="project-desc">A stylish barber shop website with services, pricing, gallery, and online appointment booking.</p>
+            <a href="https://pcstudio16.github.io/barber-demo/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-maharajji">
+              <div class="project-img-overlay">
+                <a href="https://pcstudio16.github.io/maharajji-khare-wala/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-store"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Food Business</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Maharajji Khare Wala</h3>
+            <p class="project-desc">A traditional food business website with authentic branding, menu showcase, and customer engagement sections.</p>
+            <a href="https://pcstudio16.github.io/maharajji-khare-wala/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-salon">
+              <div class="project-img-overlay">
+                <a href="https://rahulsaloon.netlify.app/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-spa"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Salon</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Salon Website</h3>
+            <p class="project-desc">A premium beauty salon website with services, pricing, team section, and elegant feminine design aesthetic.</p>
+            <a href="https://rahulsaloon.netlify.app/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-food">
+              <div class="project-img-overlay">
+                <a href="https://funny-lebkuchen-8afd02.netlify.app/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-hamburger"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Food</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Food Website</h3>
+            <p class="project-desc">A vibrant food delivery website with menu categories, featured items, and an appetizing visual experience.</p>
+            <a href="https://funny-lebkuchen-8afd02.netlify.app/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <div class="project-img project-img-business">
+              <div class="project-img-overlay">
+                <a href="https://69985d6677613f531571ee12--incomparable-palmier-381a4c.netlify.app/" target="_blank" class="project-preview-btn">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <div class="project-category-icon"><i class="fas fa-briefcase"></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Business</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Business Website</h3>
+            <p class="project-desc">A corporate business website with services, team profiles, and a professional clean design for enterprises.</p>
+            <a href="https://69985d6677613f531571ee12--incomparable-palmier-381a4c.netlify.app/" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="services-bg">
+      <div class="services-blob"></div>
+    </div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">Premium web solutions for your business</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon-wrapper">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="service-icon-glow"></div>
+          </div>
+          <h3 class="service-title">Business Website Development</h3>
+          <p class="service-desc">Complete professional websites for businesses of all sizes — hospitals, restaurants, gyms, schools, and more.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Custom Design</li>
+            <li><i class="fas fa-check"></i> Fast Performance</li>
+            <li><i class="fas fa-check"></i> SEO Optimized</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon-wrapper">
+            <div class="service-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="service-icon-glow"></div>
+          </div>
+          <h3 class="service-title">Landing Page Design</h3>
+          <p class="service-desc">High-converting landing pages designed to turn visitors into customers with compelling CTAs and premium design.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> High Conversion Rate</li>
+            <li><i class="fas fa-check"></i> A/B Test Ready</li>
+            <li><i class="fas fa-check"></i> Lead Generation</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon-wrapper">
+            <div class="service-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="service-icon-glow"></div>
+          </div>
+          <h3 class="service-title">Responsive Website Design</h3>
+          <p class="service-desc">Pixel-perfect responsive websites that look and work flawlessly on all devices — mobile, tablet, and desktop.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Mobile-First Approach</li>
+            <li><i class="fas fa-check"></i> Cross-Browser Compatible</li>
+            <li><i class="fas fa-check"></i> Touch Optimized</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon-wrapper">
+            <div class="service-icon">
+              <i class="fas fa-sync-alt"></i>
+            </div>
+            <div class="service-icon-glow"></div>
+          </div>
+          <h3 class="service-title">Website Redesign</h3>
+          <p class="service-desc">Transform your outdated website into a modern, premium digital experience that impresses visitors and builds trust.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Modern UI/UX</li>
+            <li><i class="fas fa-check"></i> Improved Speed</li>
+            <li><i class="fas fa-check"></i> Better User Experience</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon-wrapper">
+            <div class="service-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <div class="service-icon-glow"></div>
+          </div>
+          <h3 class="service-title">Small Business Websites</h3>
+          <p class="service-desc">Affordable yet premium websites specifically tailored for small businesses to build their online presence effectively.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Affordable Pricing</li>
+            <li><i class="fas fa-check"></i> Quick Delivery</li>
+            <li><i class="fas fa-check"></i> Business-Focused</li>
+          </ul>
+        </div>
+
+        <div class="service-card service-cta-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-cta-content">
+            <div class="service-cta-icon"><i class="fas fa-comments"></i></div>
+            <h3>Let's Work Together</h3>
+            <p>Have a project in mind? I'd love to hear about it and help bring your vision to life.</p>
+            <a href="#contact" class="btn btn-primary"><span>Get in Touch</span> <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Have a project? Let's talk!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <h3 class="contact-info-title">Let's build something <span class="gradient-text">amazing</span> together</h3>
+          <p class="contact-info-text">I'm currently available for freelance work. Whether you need a new website, a redesign, or a landing page — let's make it happen.</p>
+          <div class="contact-details">
+            <a href="tel:7498329228" class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-item-info">
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+91 7498329228</span>
+              </div>
+            </a>
+            <a href="mailto:prashant37chaturvedi@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-item-info">
+                <span class="contact-item-label">Personal Email</span>
+                <span class="contact-item-value">prashant37chaturvedi@gmail.com</span>
+              </div>
+            </a>
+            <a href="mailto:pcstudio1600@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-envelope-open"></i>
+              </div>
+              <div class="contact-item-info">
+                <span class="contact-item-label">Studio Email</span>
+                <span class="contact-item-value">pcstudio1600@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/pcstudio16" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <div class="contact-item-info">
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-value">github.com/pcstudio16</span>
+              </div>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/pcstudio16" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:prashant37chaturvedi@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:7498329228" class="social-link" aria-label="Phone">
+              <i class="fas fa-phone-alt"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Website Development Project" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="business">Business Website Development</option>
+                <option value="landing">Landing Page Design</option>
+                <option value="responsive">Responsive Website Design</option>
+                <option value="redesign">Website Redesign</option>
+                <option value="small-biz">Small Business Website</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo">
+              <span class="logo-bracket">&lt;</span>PC<span class="logo-bracket">/&gt;</span>
+            </a>
+            <p class="footer-tagline">Building Modern, Fast & Premium Websites for Businesses.</p>
+            <div class="footer-social">
+              <a href="https://github.com/pcstudio16" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="mailto:prashant37chaturvedi@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+              <a href="tel:7498329228" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Business Websites</a></li>
+              <li><a href="#services">Landing Pages</a></li>
+              <li><a href="#services">Responsive Design</a></li>
+              <li><a href="#services">Website Redesign</a></li>
+              <li><a href="#services">Small Business Sites</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <div class="footer-contact-items">
+              <a href="tel:7498329228" class="footer-contact-item">
+                <i class="fas fa-phone-alt"></i> +91 7498329228
+              </a>
+              <a href="mailto:pcstudio1600@gmail.com" class="footer-contact-item">
+                <i class="fas fa-envelope"></i> pcstudio1600@gmail.com
+              </a>
+              <a href="https://github.com/pcstudio16" target="_blank" class="footer-contact-item">
+                <i class="fab fa-github"></i> github.com/pcstudio16
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 <span class="gradient-text">Prashant Chaturvedi</span>. All Rights Reserved.</p>
+        <p>Designed & Developed with <span class="heart">❤️</span> by Prashant Chaturvedi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
